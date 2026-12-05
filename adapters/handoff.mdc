@@ -1,0 +1,12 @@
+---
+description: Handback skill for saving and resuming AI sessions
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# Handback
+
+When the user says "save handoff", write `HANDOFF.md` using the template.
+When the user says "resume from handoff", read `HANDOFF.md` and continue.
+
+Rules: max 150 lines, redact secrets, archive existing file first, mark guesses (unverified).
