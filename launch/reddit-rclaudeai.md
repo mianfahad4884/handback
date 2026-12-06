@@ -7,6 +7,6 @@ attempts, exact next step) and resumes in a fresh chat.
 
 Install: curl ... | bash. Then say "save handoff".
 
-Repo: https://github.com/YOURNAME/handback
+Repo: https://github.com/mianfahad4884/handback
 
 Looking for feedback on the template sections.

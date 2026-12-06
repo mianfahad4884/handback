@@ -5,13 +5,13 @@ Save a long AI session into a `HANDOFF.md`. Resume it in a fresh chat without lo
 ## Install (30 seconds)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOURNAME/handback/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mianfahad4884/handback/main/install.sh | bash
 ```
 
 Or Windows PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/YOURNAME/handback/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/mianfahad4884/handback/main/install.ps1 | iex
 ```
 
 ## Usage
