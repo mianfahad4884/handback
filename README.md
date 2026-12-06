@@ -72,6 +72,28 @@ In a fresh chat:
 
 **Q: Is it free?** Yes. MIT license.
 
+## More ways to use this skill
+
+**Across tool switches**
+Start a session in Claude Code, save, then resume in Cursor or ChatGPT:
+```
+Claude Code: > save handoff
+Cursor:      > resume from handoff
+ChatGPT:     > resume from handoff
+```
+
+**Across machines**
+Save on your laptop, then resume on your desktop — HANDOFF.md lives in your repo.
+
+**When context fills up mid-task**
+Don't wait until your context bar turns red. Say "save handoff" at natural breakpoints — after finishing a feature, fixing a bug, or before /clear.
+
+**After a crash**
+If your session dies, your last saved HANDOFF.md is still there. Resume from it instead of starting over.
+
+**With multiple projects**
+Install once, use everywhere. Each project gets its own HANDOFF.md next to the source files.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
